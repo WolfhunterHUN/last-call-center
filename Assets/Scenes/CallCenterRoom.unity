@@ -13959,7 +13959,7 @@ MonoBehaviour:
   interactableName: Objektum
   interactHint: Nyomj E-t vagy kattints
   interactionDistance: 1.2
-  exitRangeDistance: 2
+  exitRangeDistance: 1.5
   isInteractable: 1
   highlightOnLook: 1
   highlightColor: {r: 1, g: 0.015686274, b: 0.68757087, a: 1}
@@ -14797,7 +14797,7 @@ MonoBehaviour:
   interactableName: Objektum
   interactHint: Nyomj E-t vagy kattints
   interactionDistance: 2
-  exitRangeDistance: 2
+  exitRangeDistance: 1.5
   isInteractable: 1
   highlightOnLook: 1
   highlightColor: {r: 1, g: 0.015686274, b: 0.8344755, a: 1}
